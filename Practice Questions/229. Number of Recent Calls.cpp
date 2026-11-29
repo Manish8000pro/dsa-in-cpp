@@ -1,4 +1,5 @@
 // 229. Number of Recent Calls
+// Time Complexity:O(1)
 class RecentCounter {
     queue<int>q;
 public:
