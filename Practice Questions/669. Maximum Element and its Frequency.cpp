@@ -1,5 +1,6 @@
 //669. Maximum Element and its Frequency
 // Time Complexity: O(log n) for both update and query operations
+// space complexity: O(n) for the segment tree
 class SegmentTree {
 public:
 
