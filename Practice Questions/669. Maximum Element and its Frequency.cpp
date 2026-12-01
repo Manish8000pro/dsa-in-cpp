@@ -133,8 +133,8 @@ public:
         if(left <= start && end <= right) {
 
             return tree[node];
-        }
-        
+        } 
+
 
 
         int mid = start + (end - start) / 2;
