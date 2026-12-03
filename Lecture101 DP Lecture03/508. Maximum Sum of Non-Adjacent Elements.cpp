@@ -1,7 +1,7 @@
 // 508. Maximum Sum of Non-Adjacent Elements 
 // Optimized solution 
 // Time complexity. o(n);
-// space comp. o(1);
+// space complexity. o(1);
 class Solution {
 public:
     int rob(vector<int>& nums) {
