@@ -1,6 +1,6 @@
 // 508. Maximum Sum of Non-Adjacent Elements 
 // Optimized solution 
-// Time comp. o(n);
+// Time complexity. o(n);
 // space comp. o(1);
 class Solution {
 public:
