@@ -1,4 +1,5 @@
 // 311. Triplet Sum in Array
+// Time complexity:O(n^2)
 bool hasTripletSum(vector<int> &arr, int target) {
     // Code Here
 	sort(arr.begin(),arr.end());
