@@ -1,7 +1,7 @@
 //262. Egg Dropping Puzzle 
 // top down approach 
 // Time complexity : O(n*k)
-//
+// Space complexity : O(n*k)
 int findTotalFloor(int eggs ,int moves,vector<vector<int>>&dp){
     if(eggs==0 || moves==0)
     return 0;
