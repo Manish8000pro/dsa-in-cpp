@@ -1,4 +1,4 @@
-//251. Edit Distance
+//. Edit Distance
 int minStep(int m,int n,string &word1,string &word2){
     if(m==0)
     return n;
