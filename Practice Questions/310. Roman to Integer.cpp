@@ -26,3 +26,22 @@ public:
 		}
 
 	}
+
+    int romanToInt(string s) {
+        //Code here
+		int sum = 0,index=0;
+
+		while(index<s.size()-1){
+			if(num(s[index])<num(s[index+1])){
+				sum-=num(s[index]);
+			}
+			else{
+				sum+=num(s[index]);
+			}
+			index++;
+		}
+
+		sum+=num(s[index]);
+		return sum;
+    }
+};
