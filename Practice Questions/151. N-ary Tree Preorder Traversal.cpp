@@ -33,7 +33,7 @@ vector<int> preorder(Node* root) {
 
     for (Node* child : root->children) {
         vector<int> temp = preorder(child);
-        ans.insert(ans.end(), temp.begin(), temp.end());
+        ans.insert(ans.end(), temp.begin(), temp.end()); 
     }
 
     return ans;
