@@ -23,7 +23,7 @@ public:
 // Space complexity o(H) 
 
 vector<int> preorder(Node* root) {
-    vector<int> ans;
+    vector<int> ans; 
 
     if (root == nullptr) {
         return ans;
