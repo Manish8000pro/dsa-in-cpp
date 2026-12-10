@@ -43,7 +43,7 @@ public:
 
 
     // Recursive update helper
-    void updateHelper(int node, int start, int end,
+    void updateHelper(int node, int start, int end, 
                       int index, int val) {
 
         // Reached the required index
