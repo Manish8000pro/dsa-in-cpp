@@ -64,7 +64,7 @@ public:
                 2 * node + 1,
                 start,
                 mid,
-                index,
+                index, 
                 val
             );
         }
