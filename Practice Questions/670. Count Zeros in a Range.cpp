@@ -79,7 +79,7 @@ public:
                 val 
             );
         }
-        // Recalculate current node
+        // Recalculate current node 
         tree[node] =
             tree[2 * node + 1] +
             tree[2 * node + 2];
