@@ -76,7 +76,7 @@ public:
                 mid + 1,
                 end,
                 index,
-                val
+                val 
             );
         }
         // Recalculate current node
