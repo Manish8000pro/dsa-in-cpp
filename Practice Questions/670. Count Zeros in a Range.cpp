@@ -48,7 +48,7 @@ public:
 
         // Reached the required index
         if(start == end) {
-
+ 
             // 0 -> 1
             // non-zero -> 0
             tree[node] = (val == 0);
