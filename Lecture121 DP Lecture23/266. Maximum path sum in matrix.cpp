@@ -1,5 +1,6 @@
 //266. Maximum path sum in matrix
 // Time Complexity: O(n*m);
+// Space Complexity: O(1);
 int findMaximumPathSum(vector<vector<int>>& mat) {
     int n = mat.size();
     int m = mat[0].size();
