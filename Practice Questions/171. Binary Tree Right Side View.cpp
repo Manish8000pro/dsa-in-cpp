@@ -10,3 +10,44 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
+vector<int> rightSideView(TreeNode* root) { 
+
+    vector<int>ans;
+
+    queue<TreeNode*>q;
+
+    if(root == nullptr){
+        return ans;
+    }
+    q.push(root);
+
+    // BFS Traversal
+    while(!q.empty()){
+        int levelSize = q.size();
+
+        // Process current level
+            for (int i = 0; i < levelSize; i++) {
+
+                TreeNode* node = q.front();
+                q.pop();
+
+                // Last node of current level
+                if (i == levelSize - 1) {
+                    ans.push_back(node->val);
+                }
+
+                // Push left child
+                if (node->left != nullptr) {
+                    q.push(node->left);
+                }
+
+                // Push right child
+                if (node->right != nullptr) {
+                    q.push(node->right);
+                }
+            }
+    }
+
+    return ans;
+
+}
