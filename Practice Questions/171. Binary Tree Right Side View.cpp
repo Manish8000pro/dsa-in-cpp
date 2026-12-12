@@ -10,7 +10,7 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-
+// Time Complexity: O(n) where n is the number of nodes in the binary tree. we visit each node once during the BFS traversal.
 vector<int> rightSideView(TreeNode* root) { 
 
     vector<int>ans;
