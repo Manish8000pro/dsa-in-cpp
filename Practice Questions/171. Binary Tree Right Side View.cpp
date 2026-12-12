@@ -21,6 +21,7 @@ vector<int> rightSideView(TreeNode* root) {
     }
     q.push(root);
 
+    
     // BFS Traversal
     while(!q.empty()){
         int levelSize = q.size();
