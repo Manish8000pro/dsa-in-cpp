@@ -10,6 +10,7 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
+
 vector<int> rightSideView(TreeNode* root) { 
 
     vector<int>ans;
@@ -21,7 +22,7 @@ vector<int> rightSideView(TreeNode* root) {
     }
     q.push(root);
 
-    
+
     // BFS Traversal
     while(!q.empty()){
         int levelSize = q.size();
