@@ -39,14 +39,14 @@ vector<int> rightSideView(TreeNode* root) {
                     ans.push_back(node->val);
                 }
 
-                // Push left child
+                // Push left child 
                 if (node->left != nullptr) {
                     q.push(node->left);
                 }
 
                 // Push right child
                 if (node->right != nullptr) {
-                    q.push(node->right);
+                    q.push(node->right); 
                 }
             }
     }
