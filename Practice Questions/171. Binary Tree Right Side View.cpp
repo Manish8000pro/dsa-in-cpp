@@ -26,7 +26,7 @@ vector<int> rightSideView(TreeNode* root) {
 
     // BFS Traversal
     while(!q.empty()){
-        int levelSize = q.size();
+        int levelSize = q.size(); 
 
         // Process current level
             for (int i = 0; i < levelSize; i++) {
