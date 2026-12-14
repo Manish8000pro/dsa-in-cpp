@@ -14,7 +14,7 @@
 // Space Complexity: O(n) where n is the number of nodes in the binary tree. In the worst case, we may have to store all nodes at a level in the queue.
 vector<int> rightSideView(TreeNode* root) { 
 
-    vector<int>ans;
+    vector<int>ans; 
 
     queue<TreeNode*>q;
 
