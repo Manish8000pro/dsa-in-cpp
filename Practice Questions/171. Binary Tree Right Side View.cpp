@@ -47,7 +47,7 @@ vector<int> rightSideView(TreeNode* root) {
                 // Push right child
                 if (node->right != nullptr) {
                     q.push(node->right); 
-                }
+                } 
             }
     }
 
