@@ -1,7 +1,7 @@
 // 50. Spiral Matrix II
 // Direction simulation Approach
 // Time complexity: O(n^2);
-// Space complexity: O(1);
+// Space complexity: O(1); 
 vector<vector<int>> generateMatrix(int n) {
 
     vector<vector<int>>matrix(n,vector<int>(n,0));
