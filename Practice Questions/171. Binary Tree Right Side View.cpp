@@ -21,7 +21,7 @@ vector<int> rightSideView(TreeNode* root) {
     if(root == nullptr){
         return ans;
     }
-    q.push(root);
+    q.push(root); 
 
 
     // BFS Traversal
