@@ -1,5 +1,5 @@
 int linear(vector<int>& arr, int start, int n, int target) {
-    // base condition
+    // base condition 
     if(start == n){
         return -1;
     }
