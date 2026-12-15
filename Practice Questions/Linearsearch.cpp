@@ -1,4 +1,5 @@
 // Time Complexity: O(n);
+// Space Complexity: O(1);
 int linear(vector<int>& arr, int start, int n, int target) {
     // base condition 
     if(start == n){
