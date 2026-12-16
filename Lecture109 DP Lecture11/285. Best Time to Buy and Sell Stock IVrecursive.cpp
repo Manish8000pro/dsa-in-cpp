@@ -12,7 +12,7 @@ int maximumProfit(int index, int buy, int transaction, int n, vector<int>&prices
     //
     if(buy){
         
-        // Either I can buy the stock or I will not buy the stock
+        // Either I can buy the stock or I will not buy the stock 
 
     return dp[index][buy][transaction] =  max( -prices[index]+maximumProfit(index+1,0,transaction,n,prices,dp),
         maximumProfit(index+1,1,transaction,n,prices,dp));
