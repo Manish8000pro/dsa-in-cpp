@@ -28,7 +28,7 @@ int maximumProfit(int index, int buy, int transaction, int n, vector<int>&prices
     }
 }
 
-int maxProfit(int transaction, vector<int>& prices) {
+int maxProfit(int transaction, vector<int>& prices) { 
      int n = prices.size();
     vector<vector<vector<int>>>dp(n+1,vector<vector<int>>(2,vector<int>(transaction+1,-1)));
 
