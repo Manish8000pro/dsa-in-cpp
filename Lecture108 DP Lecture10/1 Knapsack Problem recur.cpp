@@ -1,4 +1,4 @@
-// 249. 0/1 Knapsack Problem
+// 249. 0/1 Knapsack Problem 
 // solution with recursive approach 
 class Solution {
   public:
