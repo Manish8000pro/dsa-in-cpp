@@ -8,7 +8,7 @@ class Solution {
         }
 
         if(n==0 || W==0)
-        return 0;
+        return 0; 
 
          return max(findMaxVal(n-1,W,val,wt), val[n-1]+findMaxVal(n-1,W-wt[n-1],val,wt));
     }
