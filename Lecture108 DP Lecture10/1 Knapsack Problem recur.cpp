@@ -17,6 +17,6 @@ class Solution {
         // Code Here
         int n = wt.size();
 
-        return findMaxVal(n,W,val,wt);
+        return findMaxVal(n,W,val,wt); 
     }
 };
