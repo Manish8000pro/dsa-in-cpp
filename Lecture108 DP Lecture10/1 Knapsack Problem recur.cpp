@@ -1,6 +1,7 @@
 // 249. 0/1 Knapsack Problem 
 // solution with recursive approach 
 // Time Complexity: O(2^n);
+// space complexity: O(n);
 class Solution {
   public:
     int findMaxVal(int n,int W,vector<int>& val,vector<int>& wt){
