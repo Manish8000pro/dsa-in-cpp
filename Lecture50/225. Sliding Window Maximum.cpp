@@ -1,5 +1,6 @@
 225. Sliding Window Maximum
 // Time Complexity: O(n);
+// Space Complexity: O(k);
 vector<int> maxSlidingWindow(vector<int>& arr, int k) { 
     int n = arr.size();
     deque<int>dq;
