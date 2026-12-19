@@ -6,6 +6,8 @@
 // j=1 : dp[i][j][k] = max(-prices[i]+dp[i+1][0][k],dp[i+1][1][k]);
 // j=0 : dp[i][j][k] = max(prices[i]+dp[i+1][1][k-1],dp[i+1][0][k])
 // Initilization:
+// k ==0, sabko zero bana do udhr
+// i == n, sabko zero bana do udhr
 int maximumProfit(int index,int buy,int transactions,int n,vector<int>&prices,vector<vector<vector<int>>>&dp){
     if(transactions == 0 || index == n){
         return 0;
