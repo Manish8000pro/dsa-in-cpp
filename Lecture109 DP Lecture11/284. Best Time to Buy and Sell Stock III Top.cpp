@@ -1,6 +1,11 @@
 //284. Best Time to Buy and Sell Stock III 
 // solution with dp and Solved by the Top Down app.
-
+// index = 0 to n (n+1) : i 0 to n
+// buy= 0 to 1 (2): j: 0 to 1
+// transaction: 2 1 0 , (3): k: 0to 2;
+// j=1 : dp[i][j][k] = max(-prices[i]+dp[i+1][0][k],dp[i+1][1][k]);
+// j=0 : dp[i][j][k] = max(prices[i]+dp[i+1][1][k-1],dp[i+1][0][k])
+// Initilization:
 int maximumProfit(int index,int buy,int transactions,int n,vector<int>&prices,vector<vector<vector<int>>>&dp){
     if(transactions == 0 || index == n){
         return 0;
