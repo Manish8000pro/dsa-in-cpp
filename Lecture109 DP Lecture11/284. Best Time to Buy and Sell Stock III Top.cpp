@@ -8,7 +8,7 @@
 // Initilization:
 // k ==0, sabko zero bana do udhr
 // i == n, sabko zero bana do udhr
-// Time Complexity: O(n*2*3) = O(n);
+// Time Complexity: O(n*2*3) = O(n); 
 // Space Complexity: O(n*2*3) = O(n); 
 int maximumProfit(int index,int buy,int transactions,int n,vector<int>&prices,vector<vector<vector<int>>>&dp){
     if(transactions == 0 || index == n){
