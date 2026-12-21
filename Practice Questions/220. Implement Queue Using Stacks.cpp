@@ -57,4 +57,4 @@ public:
     bool empty() {
         return s1.empty()&&s2.empty();
     }
-};
+}; 
