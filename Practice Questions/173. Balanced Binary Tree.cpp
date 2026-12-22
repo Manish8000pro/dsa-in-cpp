@@ -41,4 +41,4 @@ int checkHeight(TreeNode* root){
 bool isBalanced(TreeNode* root) {
 
     return checkHeight(root) != -1;  
-}
+} 
