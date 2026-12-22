@@ -10,7 +10,7 @@
  *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
  * };
  */
-// Time complexity O(n)
+// Time complexity O(n);
 // space complexity O(h);
 
 int checkHeight(TreeNode* root){
