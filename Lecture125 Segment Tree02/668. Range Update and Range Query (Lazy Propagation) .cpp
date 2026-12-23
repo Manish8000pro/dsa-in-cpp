@@ -55,7 +55,7 @@ public:
 
 
         lazy[leftChild]+=lazy[node];
-        lazy[rightChild]+=lazy[node];
+        lazy[rightChild]+=lazy[node]; 
         
         // I have already given update to my children now mark it zero
         lazy[node] = 0;
