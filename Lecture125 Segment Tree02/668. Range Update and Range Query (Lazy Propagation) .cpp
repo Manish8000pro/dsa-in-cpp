@@ -7,7 +7,7 @@ public:
     int n;
 
     SegmentTree(vector<int>& arr) {
-        // Your initialization code here
+        // Your initialization code here 
         n = arr.size();
         tree.resize(4*n);
         lazy.resize(4*n,0);
