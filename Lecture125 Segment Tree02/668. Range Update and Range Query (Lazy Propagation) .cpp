@@ -1,5 +1,5 @@
 //668. Range Update and Range Query (Lazy Propagation) 
-//
+// Time Complexity: O(logn) for both update and query
 class SegmentTree {
 public:
     vector<long long>tree;
