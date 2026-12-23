@@ -1,5 +1,5 @@
 //668. Range Update and Range Query (Lazy Propagation) 
-
+//
 class SegmentTree {
 public:
     vector<long long>tree;
