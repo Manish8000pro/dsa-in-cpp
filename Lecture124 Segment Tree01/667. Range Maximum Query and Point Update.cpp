@@ -1,5 +1,5 @@
 //667. Range Maximum Query and Point Update 
-//
+// Time Complexity : O(logn) for both update and query operations
 class SegmentTree {
 public:
 
